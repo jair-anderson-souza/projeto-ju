@@ -1,0 +1,51 @@
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:15:42.158Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"core-service","timestamp":"2025-09-13T19:23:25.477Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:25:06.763Z"}
+{"level":"info","message":"::1 - - [13/Sep/2025:19:26:01 +0000] \"POST /api/auth/register HTTP/1.1\" 400 145 \"-\" \"PostmanRuntime/7.46.0\"","service":"core-service","timestamp":"2025-09-13T19:26:01.062Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:27:33.745Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:30:06.880Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:33:17.954Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:33:32.446Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:33:51.859Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:33:52.570Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:33:54.692Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:34:13.698Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:34:28.896Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:34:49.561Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:34:51.908Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:35:20.977Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:36:00.849Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:36:18.715Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:36:38.155Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:37:12.124Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:37:13.693Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:37:35.704Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:37:37.325Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:39:32.061Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:40:07.775Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:43:01.271Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:44:44.173Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:45:26.423Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:45:28.102Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:49:37.326Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:49:39.528Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:53:15.401Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:53:16.936Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:54:41.020Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:54:42.563Z"}
+{"level":"info","message":"::1 - - [13/Sep/2025:19:55:22 +0000] \"POST /api/auth/register HTTP/1.1\" 400 145 \"-\" \"PostmanRuntime/7.46.0\"","service":"core-service","timestamp":"2025-09-13T19:55:22.932Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:55:47.107Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:55:48.717Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:57:21.614Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:57:22.957Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T19:59:42.453Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully","service":"core-service","timestamp":"2025-09-13T20:00:20.349Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T20:00:26.161Z"}
+{"level":"info","message":"::1 - - [13/Sep/2025:20:00:31 +0000] \"POST /api/auth/register HTTP/1.1\" 400 145 \"-\" \"PostmanRuntime/7.46.0\"","service":"core-service","timestamp":"2025-09-13T20:00:31.612Z"}
+{"level":"info","message":"::1 - - [13/Sep/2025:20:01:36 +0000] \"POST /api/auth/register HTTP/1.1\" 409 65 \"-\" \"PostmanRuntime/7.46.0\"","service":"core-service","timestamp":"2025-09-13T20:01:36.485Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"core-service","timestamp":"2025-09-13T20:01:58.903Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T20:10:49.015Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"core-service","timestamp":"2025-09-13T20:11:04.378Z"}
+{"level":"info","message":"Core service running on port 3001","service":"core-service","timestamp":"2025-09-13T20:12:04.006Z"}
+{"level":"info","message":"::1 - - [13/Sep/2025:20:12:53 +0000] \"POST /api/auth/register HTTP/1.1\" 409 65 \"-\" \"PostmanRuntime/7.46.0\"","service":"core-service","timestamp":"2025-09-13T20:12:53.450Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"core-service","timestamp":"2025-09-13T20:13:55.147Z"}

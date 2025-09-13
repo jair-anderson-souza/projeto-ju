@@ -1,0 +1,24 @@
+{
+  "name": "linkedin-clone",
+  "version": "1.0.0",
+  "description": "LinkedIn-style application with dual database architecture (Neo4j + MySQL)",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd core-service && npm install && cd ../people-graph-service && npm install",
+    "dev": "concurrently \"npm run dev:core\" \"npm run dev:graph\"",
+    "dev:core": "cd core-service && npm run dev",
+    "dev:graph": "cd people-graph-service && npm run dev",
+    "run": "cd core-service && npm run dev && cd ../people-graph-service && npm run dev",
+    "start": "concurrently \"npm run start:core\" \"npm run start:graph\"",
+    "start:core": "cd core-service && npm start",
+    "start:graph": "cd people-graph-service && npm start",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": ["linkedin", "social-network", "neo4j", "mysql", "microservices"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
