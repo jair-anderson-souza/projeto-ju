@@ -1,6 +1,7 @@
 #!/bin/bash
 
 docker stop $(docker ps -a -q)
+docker rm -v -f $(docker ps -qa)
 docker volume rm -f $(docker volume ls -q)
 
 echo "🚀 Starting LinkedIn Clone Application..."
@@ -39,7 +40,6 @@ npm run seed
 cd ..
 
 echo "🌐 Starting services..."
-
 npm run run
 
 echo ""
